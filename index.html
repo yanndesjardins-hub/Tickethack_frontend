@@ -20,13 +20,13 @@
         <p>Compare, book and enjoy cheap prices for train tickets: your journey starts on Tickethack.</p>
       </div>
 
-      <div class=":main_panels">
+      <div class="main_panels">
 
         <!--LEFT PANNEL--> 
 
         <div class="panel_search">
-          <input type="text" id="input-from" class="panel_input" />
-          <input type="text" id="input-to" class="panel__input" />
+          <input type="text" id="input-from" class="panel_input" placeholder="Departure"/>
+          <input type="text" id="input-to" class="panel_input" placeholder="Arrival"/>
           <input type="date" id="input-date" class="panel_input" />
           <button id="search-button" class="panel_btn">Search</button>
         </div>
@@ -34,19 +34,12 @@
         <!--RIGHT PANNEL-->
         <div class="panel_results">
           <div class="results_empty" id="results-empty">
-            <div class="results__icon">
+            <div class="results_icon">
               <img src="image/train.png" alt="Search icon" />
               </div>
               <p>Search for a trip to get started</p>
             </div>
-          <div class="results_notfound">
-              <img src="image/notfound.png" alt="Search icon" class="search-icon" />
-              <p>No trip found.</p>
-            </div>
-          <ul class="results_list"></ul>
         </div>
-
-      </div>
     </div>
   </main>
 
