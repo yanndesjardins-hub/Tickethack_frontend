@@ -1,53 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
    <title>Tickethack</title>
   <link rel="stylesheet" href="style.css" />
   </head>
 <body>
 
-  <!-- NAVBAR -->
   <nav class="navbar">
-    <div class="navbar__logo">Tickethack</div>
-    <div class="navbar__links">
+    <div class="navbar_logo">Tickethack</div>
+    <div class="navbar_links">
       <a href="cart.html" class="nav-link">Cart</a>
       <a href="bookings.html" class="nav-link">Bookings</a>
     </div>
   </nav>
 
-  <main class="hero">
-      <img src="background.jpg" /> <img>
-      <div class="hero__overlay"></div>
-
-    <div class="hero__content">
-      <div class="hero__headline">
+  <main class="main">
+      <div class="main_headline">
         <h1>Explore the world effortlessly by train!</em></h1>
         <p>Compare, book and enjoy cheap prices for train tickets: your journey starts on Tickethack.</p>
       </div>
 
-      <div class="hero__panels">
+      <div class=":main_panels">
 
-        <!-- PANNEAU GAUCHE : formulaire de recherche -->
-        <div class="panel--search">
-          <input type="text" id="input-from" class="panel__input" placeholder="From" />
-          <input type="text" id="input-to" class="panel__input" placeholder="To" />
-          <input type="date" id="input-date" class="panel__input" />
-          <button id="btn-search" class="panel__btn">Search</button>
+        <!--LEFT PANNEL--> 
+
+        <div class="panel_search">
+          <input type="text" id="input-from" class="panel_input" />
+          <input type="text" id="input-to" class="panel__input" />
+          <input type="date" id="input-date" class="panel_input" />
+          <button id="search-button" class="panel_btn">Search</button>
         </div>
 
-        <!-- PANNEAU DROIT : résultats -->
-        <div class="panel--results" id="results-panel">
-          <div class="results__empty" id="results-empty">
+        <!--RIGHT PANNEL-->
+        <div class="panel_results">
+          <div class="results_empty" id="results-empty">
             <div class="results__icon">
               <img src="image/train.png" alt="Search icon" />
               </div>
               <p>Search for a trip to get started</p>
             </div>
-            <div class="results__no-trip hidden" id="results-notfound">
+          <div class="results_notfound">
               <img src="image/notfound.png" alt="Search icon" class="search-icon" />
               <p>No trip found.</p>
             </div>
-          <ul class="results__list hidden" id="results-list"></ul>
+          <ul class="results_list"></ul>
         </div>
 
       </div>
