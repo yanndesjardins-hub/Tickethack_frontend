@@ -1,12 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tickethack</title>
+   <title>Tickethack</title>
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet" />
-</head>
+  </head>
 <body>
 
   <!-- NAVBAR -->
@@ -31,7 +28,7 @@
       <div class="hero__panels">
 
         <!-- PANNEAU GAUCHE : formulaire de recherche -->
-        <div class="panel panel--search">
+        <div class="panel--search">
           <input type="text" id="input-from" class="panel__input" placeholder="From" />
           <input type="text" id="input-to" class="panel__input" placeholder="To" />
           <input type="date" id="input-date" class="panel__input" />
@@ -39,29 +36,17 @@
         </div>
 
         <!-- PANNEAU DROIT : résultats -->
-        <div class="panel panel--results" id="results-panel">
+        <div class="panel--results" id="results-panel">
           <div class="results__empty" id="results-empty">
             <div class="results__icon">
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="34" cy="34" r="22" stroke="var(--green)" stroke-width="3"/>
-                <line x1="50" y1="50" x2="68" y2="68" stroke="var(--green)" stroke-width="3" stroke-linecap="round"/>
-                <line x1="26" y1="34" x2="42" y2="34" stroke="var(--green)" stroke-width="2.5" stroke-linecap="round"/>
-                <line x1="34" y1="26" x2="34" y2="42" stroke="var(--green)" stroke-width="2.5" stroke-linecap="round"/>
-              </svg>
+              <img src="image/train.png" alt="Search icon" />
+              </div>
+              <p>Search for a trip to get started</p>
             </div>
-            <p>Search for a trip to get started</p>
-          </div>
-          <div class="results__no-trip hidden" id="results-notfound">
-            <div class="results__icon">
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="34" cy="34" r="22" stroke="var(--green)" stroke-width="3"/>
-                <line x1="50" y1="50" x2="68" y2="68" stroke="var(--green)" stroke-width="3" stroke-linecap="round"/>
-                <line x1="26" y1="26" x2="42" y2="42" stroke="var(--green)" stroke-width="2.5" stroke-linecap="round"/>
-                <line x1="42" y1="26" x2="26" y2="42" stroke="var(--green)" stroke-width="2.5" stroke-linecap="round"/>
-              </svg>
+            <div class="results__no-trip hidden" id="results-notfound">
+              <img src="image/notfound.png" alt="Search icon" class="search-icon" />
+              <p>No trip found.</p>
             </div>
-            <p>No trip found.</p>
-          </div>
           <ul class="results__list hidden" id="results-list"></ul>
         </div>
 
@@ -69,6 +54,6 @@
     </div>
   </main>
 
-  <script src="js/index.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
