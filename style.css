@@ -67,6 +67,7 @@ body {
   grid-row: 3 / 11;
   background-color: white;
   border-radius: 12px;
+  overflow: scroll;
 }
 
 .panel_input {

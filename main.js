@@ -11,16 +11,25 @@ document.querySelector('#search-button').addEventListener("click", function () {
         .then(response => response.json())
         .then(data => {
             if (data) {
-                document.querySelector('#results-empty').innerHTML = ''
+                document.querySelector('#results-empty').innerHTML = ``
                 for (const element of data) {
                     const getHour = String(new Date(element.date).getHours()).padStart(2, '0');
                     const getMinute = String(new Date(element.date).getMinutes()).padStart(2, '0')
                     document.querySelector('#results-empty').innerHTML +=
                         `<p class="trip-id" style="display:none">${element._id}</p>
-                    <span class="trip-list">${element.departure} > ${element.arrival} ${getHour}:${getMinute} ${element.price} € </span><button id="${element._id}">Book</button></br>
+                    <span class="trip-list">${element.departure} > ${element.arrival} ${getHour}:${getMinute} ${element.price} € </span><button class="book" style="display: bloc;">Book</button></br>
                     `
                 }
             }
         }
         )
+})
+
+document.querySelectorAll('.book').addEventListener("click", function () {
+console.log('click')
+    // fetch('http://localhost:3000/trips', {
+    //     method: 'POST',
+    //     headers: { 'Content-Type': 'application/json' },
+    //     body: JSON.stringify({ departure, arrival, date }),
+    // })
 })
