@@ -88,6 +88,13 @@ body {
   color: white;
 }
 
+.panel_btn:hover {
+  background-color: #1c5339;
+}
+.panel_btn:active {
+  transform: scale(0.95);
+}
+
 .panel_results {
   grid-column: 14 / 20;
   grid-row: 3 / 11;
@@ -129,16 +136,28 @@ body {
   color: white;
 } */
 
+.bookbutton:hover {
+  background-color: #1a4f36;
+}
+
+.bookbutton:active {
+  transform: scale(0.95);
+}
+
 .cart {
-  grid-column: 14 / 20;
-  grid-row: 3 / 11;
+  grid-column: 5 / 21;   /* centré sur 16 colonnes */
+  grid-row: 3 / 12;
   background-color: white;
   border-radius: 12px;
   padding: 24px;
-  display: flex;
-  align-items: center;
   color: #000000;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  gap: 12px;
+}
+
+.del-btn{}
+
+.totalblock{
+  
 }
