@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html  id="container">
+<html  >
 <head>
    <title>Tickethack</title>
   <link rel="stylesheet" href="style.css" />
@@ -14,37 +14,36 @@
     </div>
   </nav>
 
-  <main class="main">
-      <div class="main_headline">
-        <h1>Explore the world effortlessly by train!</em></h1>
-        <p>Compare, book and enjoy cheap prices for train tickets: your journey starts on Tickethack.</p>
-      </div>
 
-      <div class="main_panels">
+  <div class="headline">
+    <h1>Explore the world effortlessly by train!</em></h1>
+    <p>Compare, book and enjoy cheap prices for train tickets: your journey starts on Tickethack.</p>
+  </div>
+
+ 
 
         <!--LEFT PANNEL--> 
 
-        <div class="panel_search">
-          <input type="text" id="input-from" class="panel_input" placeholder="Departure"/>
-          <input type="text" id="input-to" class="panel_input" placeholder="Arrival"/>
-          <input type="date" id="input-date" class="panel_input" />
-          <button id="search-button" class="panel_btn">Search</button>
-        </div>
+    <div class="panel_search">
+      <input type="text" id="input-from" class="panel_input" placeholder="Departure"/>
+      <input type="text" id="input-to" class="panel_input" placeholder="Arrival"/>
+      <input type="date" id="input-date" class="panel_input" />
+      <button id="search-button" class="panel_btn">Search</button>
+    </div>
 
         <!--RIGHT PANNEL-->
-        <div class="panel_results">
-          <div class="results_empty" id="results-empty"> <!--CLASSE A RENOMMER-->
-            <div class="results_icon">
-              <img src="image/train.png" alt="Search icon" />
-              <div><button class=""></button></div>
-              </div>
-              <p>Search for a trip to get started</p>
-             <div><button class=""></button></div>
-            </div>
+    <div class="panel_results">
+      <div class="results_empty" id="results-empty"> <!--CLASSE A RENOMMER-->
+        <div class="results_icon">
+          <img src="image/train.png" alt="Search icon" />
+          <div><button class=""></button></div>
+          </div>
+          <p>Search for a trip to get started</p>
+          <div><button class=""></button></div>
         </div>
     </div>
-  </main>
-
+ 
+ 
   <script src="main.js"></script>
 </body>
 </html>
