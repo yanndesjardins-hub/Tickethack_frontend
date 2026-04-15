@@ -17,7 +17,7 @@ document.querySelector('#search-button').addEventListener("click", function () {
                     const getMinute = String(new Date(element.date).getMinutes()).padStart(2, '0')
                     document.querySelector('#results-empty').innerHTML +=
                         `<p class="trip-id" style="display:none">${element._id}</p>
-                    <span class="trip-list">${element.departure} > ${element.arrival} ${getHour}:${getMinute} ${element.price} € </span><button class="book" style="display: bloc;">Book</button></br>
+                    <span class="trip-list">${element.departure} > ${element.arrival} ${getHour}:${getMinute} ${element.price} € </span><button class="bookbutton" style="display: bloc;">Book</button></br>
                     `
                 }
             }

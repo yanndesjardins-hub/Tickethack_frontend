@@ -20,7 +20,7 @@ fetch('http://localhost:3000/cart/69df469dea5a81d3247582a4')
             for (const element of data.trips) {
                 const getHour = String(new Date(element.date).getHours()).padStart(2, '0');
                 const getMinute = String(new Date(element.date).getMinutes()).padStart(2, '0')
-                document.querySelector('#row').innerHTML += `<span id="${element._id}"> ${element.departure} > ${element.arrival} </span> <span> ${getHour}:${getMinute} </span> <span> ${element.price} € </span>`
+                document.querySelector('#row').innerHTML += `<span id="${element._id}"> ${element.departure} > ${element.arrival} </span> <span> ${getHour}:${getMinute} </span> <span> ${element.price} € </span><button class="del-btn">X</button></br>`
                 price += element.price
             }
 
