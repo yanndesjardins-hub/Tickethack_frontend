@@ -121,13 +121,13 @@ body {
   display: none;
 }
 
-.bookbutton {
+/* .bookbutton {
   background-color: #3dba7f;
   border: 1px none #adadad;
   border-radius: 8px;
   font-size: 1rem;
   color: white;
-}
+} */
 
 .cart {
   grid-column: 14 / 20;
