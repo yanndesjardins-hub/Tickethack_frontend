@@ -62,13 +62,6 @@ body {
   padding: 5px;
 }
 
-.panel_results {
-  grid-column: 14 / 20;
-  grid-row: 3 / 11;
-  background-color: white;
-  border-radius: 12px;
-}
-
 .panel_input {
   width: 70%;
   padding: 10px 10px;
@@ -93,4 +86,59 @@ body {
   display: flex;
   justify-content: center;
   color: white;
+}
+
+.panel_results {
+  grid-column: 14 / 20;
+  grid-row: 3 / 11;
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: scroll;
+}
+
+.results_empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8rem;
+}
+
+.results_icon img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.hidden {
+  display: none;
+}
+
+.bookbutton {
+  background-color: #3dba7f;
+  border: 1px none #adadad;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: white;
+}
+
+.cart {
+  grid-column: 14 / 20;
+  grid-row: 3 / 11;
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
